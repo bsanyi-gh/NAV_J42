@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J42" info="Egyéb jövedéki szakterületi bejelentések, kérelmek, nyilatkozatok" mainDocumentId="NAV_J42" major="1" minor="42" mukodesiMod="NORMAL" name="NAV_J42" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Egyéb jövedéki szakterületi bejelentések, kérelmek, nyilatkozatok" webName="NAV_J42" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J42" info="Egyéb jövedéki szakterületi bejelentések, kérelmek, nyilatkozatok" mainDocumentId="NAV_J42" major="1" minor="43" mukodesiMod="NORMAL" name="NAV_J42" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Egyéb jövedéki szakterületi bejelentések, kérelmek, nyilatkozatok" webName="NAV_J42" webOnell="false">
     <Form id="NAV_J42" name="NAV_J42" webDefaultLength="4" webInfo="Egyéb jövedéki szakterületi bejelentések, kérelmek, nyilatkozatok" webName="NAV_J42">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>

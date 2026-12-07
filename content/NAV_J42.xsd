@@ -2,10 +2,10 @@
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J42/1.42.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J42/1.43.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J42/1.42.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J42/1.43.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
@@ -11033,20 +11033,6 @@
          <documentation>Beadvány szövege</documentation>
       </annotation>
       <all>
-         <element name="Field_0BXXXXB004A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (01_lapszam)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="3"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0BXXXXC001A"
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
